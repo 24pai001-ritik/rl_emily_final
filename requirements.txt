@@ -1,12 +1,12 @@
 supabase>=2.0.0
 python-dotenv>=1.0.0
 numpy>=1.21.0
-<<<<<<< HEAD
 sentence-transformers>=2.2.0
-google-genai
-langchain-openai
-langchain-core
-requests
-pytz
-=======
->>>>>>> 1da14f9b985884c988152cd658d6fac1637e6ce5
+google-genai>=0.8.0
+langchain-openai>=0.1.0
+langchain-core>=0.2.0
+requests>=2.31.0
+pytz>=2023.3
+torch>=2.0.0
+transformers>=4.30.0
+scipy>=1.10.0
